@@ -13,7 +13,8 @@ class UserSeeder extends Seeder
         // Create Super Admin
         User::create([
             'name' => 'Emmanuel N',
-            'email' => 'emmanuelnavaraj@gmail.com',
+            'email' => '
+            ',
             'password' => Hash::make('Emmanuel123!'),
             'role' => 'super_admin',
             'is_active' => true,

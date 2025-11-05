@@ -52,4 +52,8 @@ class User extends Authenticatable
     {
         return in_array($this->role, ['super_admin', 'admin']);
     }
+    public function serviceRequests()
+    {
+        return $this->hasMany(ServiceRequest::class);
+    }
 }
